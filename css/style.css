@@ -1,0 +1,878 @@
+@charset "UTF-8";
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  list-style: none;
+}
+/*--------------------------- body ---------------------*/
+body {
+  background: #f7eee8;
+  color: #654844;
+  font-family: "Klee One", cursive;
+}
+img {
+  max-width: 100%;
+} /* 画像が親要素からはみ出さない */
+main {
+  padding-top: 130px;
+}
+/* -------------------------header---------------------- */
+header {
+  background: #f7eee8;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+/* logoとnavを横に並べる */
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+/* .header-logo ----------------------*/
+.header-logo {
+  width: 380px;
+  max-width: 100%;
+  height: auto;
+}
+/* nav ul------------------------------ */
+nav ul {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+/* nav---------------------------- */
+nav ul a {
+  color: #654844;
+  font-size: 20px;
+}
+/* ----------------------------------hero----------------------------------- */
+.hero {
+  position: relative;
+  width: 90%;
+  max-width: 1100px;
+  height: 500px;
+  box-sizing: border-box;
+  margin: 20px auto 0;
+  border-radius: 20px;
+  overflow: hidden;
+  isolation: isolate;
+}
+.hero-slides {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  overflow: hidden;
+}
+.hero-slides img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+.hero-slides picture {
+  display: contents;
+}
+.hero-slides picture img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+.hero-slides picture img.active {
+  opacity: 1;
+}
+.hero-slides img.active {
+  opacity: 1;
+}
+.hero-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 12px;
+  z-index: 10;
+}
+.dot {
+  width: 14px;
+  height: 14px;
+  border: 2px solid #fff9f6;
+  border-radius: 50%;
+  background-color: #b9828d;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: 0.3s;
+}
+.dot.active {
+  background-color: #654844;
+  opacity: 1;
+  transform: scale(1.25);
+}
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 1000px;
+  min-height: 500px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hero-text {
+  display: inline-block;
+  padding: 30px 100px 50px;
+  background: rgba(255, 250, 245, 0.405);
+  border-radius: 95%;
+  text-align: center;
+}
+.hero-logo {
+  display: block;
+  width: 160px;
+  height: auto;
+  margin: 0 auto 10px;
+}
+.hero p {
+  margin-top: 10px;
+ font-weight: 500;
+ font-size: 16px;
+}
+
+
+/*-------------------------------------------- about----------------------------------- */
+.about {
+  padding: 10px 15px;
+}
+.about-inner {
+  max-width: 1100px;
+  border-radius: 20px;
+  margin: 15px auto 0;
+  box-sizing: border-box;
+  background: #ece1e1;
+  display: flex;
+  flex-direction: row;
+  align-items: stretch;
+  padding: 35px 15px;
+  gap: 40px;
+}
+
+/* --------------------------------左側のABOUT------------------------------ */
+.about-item1 {
+  width: 45%;
+  flex-shrink: 0;
+  position: relative;
+}
+.about-item1 img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+   transition: transform 1s ease;
+}
+.about-item1 img:hover {
+   transform: scale(1.03);
+}
+
+/* --------------------------------右側のABOUT------------------------------ */
+.about-item2 {
+  flex: 1;
+  text-align: center;
+}
+.about-item2 img {
+  display: block;
+  width: 220px;
+  max-width: 80%;
+  height: auto;
+  margin: 20px auto;
+}
+.about-item2 p {
+  text-align: center;
+  line-height: 1.8;
+}
+/* ----------------------------MENU----------------------------------------------------------*/
+.menu {
+  background: #f7eee8;
+  padding: 20px 15px;
+  text-align: center;
+}
+.menu-inner {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 35px 15px;
+  box-sizing: border-box;
+  background: #ebd5d8;
+  border-radius: 20px;
+}
+.menu h2 {
+  font-size: 30px;
+}
+.menu h3 {
+  color: #654844;
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+.menu-intro {
+  color: #654844;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+/* メニューカード全体 */
+.menu-list {
+  width: 100%;
+  max-width: 100%;
+  margin: 30px auto 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+/* 1つずつのメニューカード */
+.menu-item {
+  width: 100%;
+  min-width: 0;
+  background: #fff9f6;
+  padding: 15px;
+  border-radius: 18px;
+}
+/* メニューの写真 */
+.menu-item img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+/* メニュー名 */
+.menu h4 {
+  color: #654844;
+  font-size: 20px;
+  line-height: 1.6;
+  margin: 15px 3px 10px;
+}
+/* price */
+.menu-item .price {
+  color: #b9828d;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+/* メニューの説明 */
+.menu-item .menu-comment {
+  color: #654844;
+  font-size: 15px;
+  line-height: 1.9;
+  text-align: center;
+}
+.menu-item img {
+  transition: transform 0.3s ease;
+}
+.menu-item img:hover {
+  transform: scale(1.03);
+}
+.menu-btn {
+  display: block;
+  margin-top: 30px;
+  padding: 10px 30px;
+  background-color: #b9828d;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 30px;
+  font-family: "Klee One", cursive;
+  font-size: 20px;
+  font-weight: 400;
+  transition: 0.5s;
+  text-align: center;
+}
+.front-menu a {
+  font-size: 20px;
+  color: #654844;
+  text-decoration: underline;
+}
+.menu-image {
+  display: block;
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 55px;
+}
+/* -------------------------INFORMATION--------------------------- */
+.information {
+  background-color: #f7eee8;
+  padding: 10px 15px 20px;
+  text-align: center;
+}
+.information-inner {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 35px 15px;
+  background-color: #f3e3e3;
+  border-radius: 20px;
+  box-sizing: border-box;
+  color: #654844;
+  text-align: center;
+}
+
+.information h2 {
+  font-size: 30px;
+}
+.section-subtitle {
+  margin-bottom: 25px;
+}
+.information-list {
+  display: flex;
+  justify-content: center;
+  padding: 35px 15px;
+  gap: 30px;
+}
+
+.information-item {
+  flex: 1;
+  padding: 20px 15px;
+  background-color: #e8d4c3;
+  border-radius: 15px;
+}
+.information-item1 {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  line-height: 1.9;
+  text-align: center;
+}
+.information-item h3 {
+  color: #654844;
+  margin-bottom: 10px;
+}
+
+.information-item p {
+  color: #654844;
+  font-size: 15px;
+}
+/* information　-----------------------news追加--------------------------- */
+.section-subtitle2 {
+    font-size: 24px;
+    border-top: 5px dotted #d9b4b8;
+    padding-top:20px;
+    width: 100%;
+}
+.news-page h1{
+  text-align: center;
+}
+.news-list {
+  max-width: 850px;
+  margin: 25px auto 10px;
+  text-align: left;
+}
+.news-item {
+  padding: 18px 10px;
+  border-bottom: 1px solid #cfaeb1;
+}
+.news-menu {
+  padding: 2px 15px;
+  border: 1px solid #cfaeb1;
+  border-radius: 15px;
+}
+.news-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+.news-content a {
+  font-size: 18px;
+  color: #654844;
+  margin:10px 30px 0;
+}
+.news-content a:hover {
+  font-size: 20px;
+  color: #b9828d;
+}
+
+/* -------------------------ACCESS-------------------------- */
+.access {
+  background-color: #f7eee8;
+  padding: 10px 15px 20px;
+  text-align: center;
+}
+.access h2 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+.access-inner {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 35px 15px;
+  background-color: #e4cfcf;
+  border-radius: 20px;
+  box-sizing: border-box;
+  color: #654844;
+}
+.access-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.access-subtitle {
+  margin-bottom: 25px;
+}
+.access-list {
+  display: flex;
+  flex-direction: row;
+  text-align: left;
+  align-items: center;
+  gap: 50px;
+  padding: 0 30px;
+}
+.access-item h3 {
+  font-size: 22px;
+  margin-bottom: 5px;
+}
+.access-item p {
+  white-space: nowrap;
+  font-size: 20px;
+}
+.access-item {
+  width: 100%;
+}
+
+/* access　右側--------------------------------- */
+.access-item2 {
+  flex: 1.2;
+  min-width: 0;
+}
+.access-item2 img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+}
+
+/* -------------------footer------------------------------------- */
+.site-footer {
+  padding: 0 15px 50px;
+}
+.footer-inner {
+  font-family: "Klee One", cursive;
+  color: #fff9f6;
+  text-align: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 15px 20px;
+  background: #654844;
+  border-radius: 20px;
+  line-height: 1;
+}
+.footer-logo {
+  display: block;
+  width: 180px;
+  height: auto;
+  margin: 0 auto;
+}
+.footer-inner p {
+  display: block;
+  font-size: 15px;
+}
+.site-footer small {
+  display: block;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+/* ------------------CONTACT-------------------------------------------*/
+.contact {
+  background: #f7eee8;
+  padding: 20px 20px;
+  text-align: center;
+}
+.contact-inner {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 35px 15px;
+  background-color: #eedde0;
+  box-sizing: border-box;
+  border-radius: 20px;
+}
+.contact h2 {
+  color: #654844;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+.contact-message {
+  color: #654844;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 30px;
+}
+.contact-form {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 30px;
+  background: #f8eeee;
+  border-radius: 18px;
+  text-align: left;
+}
+.contact-form label {
+  display: block;
+  margin: 18px 0 8px;
+  color: #654844;
+  font-weight: bold;
+}
+.contact-form input,
+.contact-form textarea {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #f1e1e0;
+  border-radius: 8px;
+  background: #fff;
+  color: #654844;
+  font: inherit;
+}
+.contact-form textarea {
+  resize: vertical;
+}
+.contact-form button {
+  display: block;
+  width: 160px;
+   margin: 25px auto 0;
+  padding: 10px;
+  border: 0;
+  border-radius: 25px;
+  background: #a7344b;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+.contact-form button:hover {
+  opacity: 0.85;
+}
+.form-note {
+  color: #898280;
+  font-size: 12px;
+  margin-top: 15px;
+}
+.back-home a {
+  font-size: 20px;
+  color: #654844;
+  text-decoration: underline;
+}
+/* ----------------ハンバーガーメニュー-------------------------------------- */
+/* PC */
+.hamburger {
+  display: none;
+}
+.site-nav {
+  display: block;
+}
+.site-nav ul {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+/* ホバー */
+.site-nav a:hover {
+  color: #b9828d;
+}
+/* スマホ用 */
+@media screen and (max-width: 768px) {
+  .hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    width: 40px;
+    height: 40px;
+    padding: 7px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+    z-index: 100;
+  }
+  .hamburger span {
+    display: block;
+    flex-shrink: 0;
+    width: 26px;
+    height: 2px;
+    background-color: #654844;
+    border-radius: 3px;
+    transition:
+      transform 0.3s,
+      opacity 0.3s;
+  }
+  .hamburger.active span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+  }
+  .hamburger.active span:nth-child(2) {
+    opacity: 0;
+  }
+  .hamburger.active span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+  }
+  .site-nav {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    background: #f7eee8;
+    z-index: 90;
+  }
+  .site-nav.open {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .site-nav ul {
+    flex-direction: column;
+    gap: 30px;
+    padding: 20px;
+  }
+  .site-nav ul a {
+    font-size: 22px;
+  }
+}
+
+/* ======================min==========スマホ→=PC用（769px以上）=============================== */
+@media screen and (min-width: 769px) {
+  .menu-list {
+    flex-direction: row;
+    align-items: stretch;
+    gap: 25px;
+  }
+  .menu-item {
+    flex: 1;
+  }
+  main section.hero#home {
+    width: calc(100% - 40px);
+    max-width: 1100px;
+    height: 500px;
+    margin: 20px auto;
+  }
+  .hero-slides {
+    border-radius: 20px;
+    overflow: hidden;
+  }
+  .hero-slides img {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+  }
+}
+/* ================max=================pc→スマホ用（768px以下）================================= */
+@media screen and (max-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+  }
+  .header-logo {
+    width: 260px;
+  }
+  nav ul {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+  nav ul a {
+    font-size: 15px;
+  }
+  .hero {
+    height: 380px;
+    min-height: 380px;
+    padding: 0;
+    border-radius: 20px;
+    overflow: hidden;
+  }
+  /* .hero-text {
+  width: calc(100% - 30px);
+  max-width: 100%;
+  padding: 25px 15px;
+  box-sizing: border-box;
+} */
+  .hero-slides {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    overflow: hidden;
+  }
+  .hero-slides img {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    border-radius: 20px;
+  }
+  .hero-inner {
+    min-height: 380px;
+    padding: 20px 0;
+  }
+  .hero h2 {
+    font-size: 23px;
+  }
+  .hero p {
+    font-size: 17px;
+
+  }
+  .about-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 25px;
+    padding: 40px 20px;
+  }
+  .about-item1,
+  .about-item2 {
+    width: 100%;
+    flex: none;
+  }
+  .information-list {
+    flex-direction: column;
+    gap: 15px;
+  }
+  main section.hero#home,
+  main section.hero#home .hero-slides {
+    border-radius: 20px;
+    overflow: hidden;
+  }
+  main section.hero#home .hero-slides {
+    clip-path: inset(0 round 20px);
+    -webkit-clip-path: inset(0 round 20px);
+  }
+  main section.hero#home .hero-slides img {
+    border-radius: 20px;
+  }
+  .access-list {
+    flex-direction: column;
+    padding: 0 10px;
+  }
+
+  .access-item,
+  .access-item2 {
+    width: 100%;
+  }
+}
+
+html {
+  scroll-padding-top: 135px;
+}
+
+/* --------------------------見出しh2 */
+.about h2,
+.menu h2,
+.information h2,
+.access h2 {
+  display: block;
+  position: relative;
+  font-size: 30px;
+  font-weight: 1000;
+  width: 100%;
+  margin: 0 auto;
+  border-bottom: 5px solid #d9b4b8;
+  text-align: center;
+  letter-spacing: 0.08em;
+}
+
+/* -----------------news.html------------------------ */
+.news-page {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  font-family: "Klee One", cursive;
+}
+.news-page-item {
+  background-color: #e9e4df;
+  border-radius: 20px;
+  margin: 15px;
+}
+.news-cate {
+  padding: 15px;
+}
+.news-page-item time { 
+  display: block;
+  text-align: left;
+  font-size: 13px;
+  color: #898280;
+}
+.news-menu{
+  font-size: 18px;
+  font-weight: bold;
+  background-color: #807372;
+  color: #fff;
+}
+.news-inner {
+  padding: 15px;
+}
+.news-page h1 {
+  padding: 0;
+  margin: 20px 15px;
+  /* text-align: center; */
+}
+.news-page h2 {
+  margin: 0;
+}
+.news-entry {
+  padding: 0 40px 10px;
+}
+.back-home-list {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+/* --------------------------ボタン--------------------------------------- */
+.more-link,
+.back-home a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 30px;
+  border: 1px solid #b9828d;
+  border-radius: 30px;
+  background-color: #b9828d;
+  color: #fff9f6;
+  font-size: 22px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.more-link:hover,
+.back-home a:hover {
+  background-color: #a66f7a;
+  color: #fff9f6;
+  font-size: 25px;
+}

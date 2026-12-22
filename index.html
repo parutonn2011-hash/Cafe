@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>わたし日和</title>
+        <link rel="stylesheet" href="css/style.css" />
+        <script src="js/script.js" defer></script>
+        <link rel="icon" type="image/png" href="img/fabicon.png" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+    href="https://fonts.googleapis.com/css2?family=Klee+One&family=Shippori+Mincho:wght@400;500;600&display=swap"
+    rel="stylesheet"
+/>
+    </head>
+
+    <body>
+        <header>
+            <div class="header-inner">
+                <a href="index.html"
+                    ><img
+                        src="img/logo-header.png"
+                        alt="わたし日和"
+                        class="header-logo"
+                    />
+                </a>
+
+                <button
+                    class="hamburger"
+                    type="button"
+                    aria-label="メニューを開く"
+                    aria-expanded="false"
+                    aria-controls="site-nav"
+                >
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+
+                <nav class="site-nav" id="site-nav">
+                    <ul>
+                        <li><a href="index.html">HOME</a></li>
+                        <li><a href="#about">ABOUT</a></li>
+                        <li><a href="menu.html">MENU</a></li>
+                        <li><a href="#info">INFO</a></li>
+                        <li><a href="#access">ACCESS</a></li>
+                        <li><a href="contact.html">CONTACT</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+ <main>
+ <!------------HERO-------------------------------------------------->
+            <section class="hero" id="home">
+                <div class="hero-slides">
+                    <img
+                        src="img/hero.png"
+                        class="slide active"
+                        alt="カフェの店内"
+                    />
+                    <img
+                        src="img/takeout.png"
+                        class="slide"
+                        alt="テイクアウトのお知らせ"
+                    />
+                    <picture>
+                        <source
+                            media="(max-width: 768px)"
+                            srcset="img/osirase-sp.png"
+                        />
+                        <img
+                            src="img/osirase-pc.png"
+                            class="slide"
+                            alt="営業時間のお知らせ"
+                        />
+                    </picture>
+                </div>
+                <div class="hero-dots">
+                    <button
+                        class="dot active"
+                        aria-label="1枚目の画像"
+                    ></button>
+                    <button class="dot" aria-label="2枚目の画像"></button>
+                    <button class="dot" aria-label="3枚目の画像"></button>
+                </div>
+                <div class="hero-inner">
+                    <div class="hero-text">
+                        <img src="img/logo-toumei.png" alt="わたし日和" class="hero-logo" />
+                        <h2>やさしく整える場所</h2>
+                        <p>身体にやさしいごはんと、
+                         <br>ほっとできるひとときを。</p>
+
+                    </div>
+                </div>
+            </section>
+ <!------------ABOUT-------------------------------------------------->
+            <section class="about" id="about">
+                <div class="about-inner">
+                    <div class="about-item1">
+                        <img src="img/lunch.png" alt="ランチ画像" />
+                    </div>
+
+                    <div class="about-item2">
+                        <h2>ABOUT</h2>
+
+                        <img src="img/logomoji.png" alt="わたし日和のロゴ" />
+                        <p>毎日がんばるわたしに、ほっとひと息つける時間を。</p>
+                        <br />
+                        <p>
+                            「わたし日和」は、自宅の一室を<br />リノベーションして生まれた、小さなカフェです。
+                        </p>
+                        <br />
+                        <p>
+                            身体にやさしいランチや<br />日替わりのシフォンケーキをご用意しています。<br /><br />
+                            忙しい毎日の中で、<br />少しだけ自分を大切にする時間を過ごしてほしい。<br />そんな思いから生まれたカフェです。
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+<!------------MENU-------------------------------------------------->
+            <section class="menu" id="menu">
+                <div class="menu-inner">
+                    <h2>MENU</h2>
+                    <h3>Lunch・Cafe</h3>
+                    <p class="menu-intro">からだにやさしいおすすめメニュー</p>
+                    <div class="menu-list">
+                        <div class="menu-item">
+                            <img src="img/lunchset.png" alt="日替わりランチ" />
+                            <h4>日替わりランチ</h4>
+                            <p class="price">¥1,500</p>
+                            <p class="menu-comment">
+                                旬の野菜をたっぷり取り入れ<br />発酵食品や麹のやさしい旨みを生かした<br />からだにうれしい日替わりランチ
+                            </p>
+                        </div>
+
+                        <div class="menu-item">
+                            <img
+                                src="img/cakeset.png"
+                                alt="日替わりシフォンケーキ"
+                            />
+                            <h4>日替わり米粉シフォン</h4>
+                            <p class="price">¥800</p>
+                            <p class="menu-comment">
+                                ふんわり、しっとり<br />季節のおいしさを楽しむケーキ<br />ゆったりとしたひとときを<br />(ドリンク付＋400円)
+                            </p>
+                        </div>
+
+                        <div class="menu-item">
+                            <img src="img/deuce.png" alt="ドリンクとケーキ" />
+                            <h4>Ｄｒｉｎｋメニュー</h4>
+                            <p class="price">¥500〜</p>
+                            <p class="menu-comment">
+                                お好きなドリンクやケーキを<br />ご自分のペースでゆっくり<br />お楽しみください
+                            </p>
+                        </div>
+                    </div>
+                    <a href="menu.html" class="more-link">すべてのMENU ></a>
+                </div>
+            </section>
+
+  <!------------------------------------------INFORMATION----------------------------------------------->
+            <section class="information section-space" id="info">
+                <div class="information-inner">
+                    <h2>INFORMATION</h2>
+                    <p class="section-subtitle">営業時間・定休日・お知らせ</p>
+                    <div class="information-list">
+                        <div class="information-item">
+                            <h3>営業時間</h3>
+                            <p>11:30〜16:00</p>
+                        </div>
+                        <div class="information-item">
+                            <h3>定休日</h3>
+                            <p>土日祝日</p>
+                        </div>
+                        <div class="information-item">
+                            <h3>お知らせ</h3>
+                            <p>テイクアウトできます</p>
+                        </div>
+                    </div>
+ <!------------インフォメーション News追加-- ------------------------------------------------ -->
+                    <p class="section-subtitle2">NEWS</p>
+
+                    <div class="news-list">
+                        <div class="news-item">
+                            <div class="news-title">
+                                <span class="news-menu">メニュー</span>
+                                <time datetime="2026-11-02">2026.11.02</time>
+                            </div>
+                            <div class="news-content">
+                                <a href="news.html"
+                                    >本日の日替わりメニューについて</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="news-item">
+                            <div class="news-title">
+                                <span class="news-menu">イベント</span>
+                                <time datetime="2026-10-25">2026.10.25</time>
+                            </div>
+                            <div class="news-content">
+                                <a href="news.html"
+                                    >米粉シフォンケーキ教室のご案内</a
+                                >
+                            </div>
+                        </div>
+
+                        <div class="news-item">
+                            <div class="news-title">
+                                <span class="news-menu">お便り</span>
+                                <time datetime="2026-10-15">2026.10.15</time>
+                            </div>
+                            <div class="news-content">
+                                <a href="news.html">秋のおすすめドリンク登場</a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="news.html" class="more-link">詳しくはこちら ></a>
+                </div>
+            </section>
+
+ <!------------------ ACCESS --------------------------------------------------------->
+            <section class="access" id="access">
+                <div class="access-inner">
+                    <h2>ACCESS</h2>
+                    <p class="access-subtitle">住所・最寄り駅・駐車場・地図</p>
+                    <div class="access-list">
+                        <div class="access-info">
+                            <div class="access-item">
+                                <h3>住所</h3>
+                                <p>札幌市〇〇区〇〇〇 △条△丁目</p>
+                            </div>
+
+                            <div class="access-item">
+                                <h3>最寄り駅</h3>
+                                <p>〇〇駅から徒歩１０分</p>
+                            </div>
+
+                            <div class="access-item">
+                                <h3>駐車場</h3>
+                                <p>２台分あり</p>
+                            </div>
+                        </div>
+
+                        <div class="access-item2">
+                            <img src="img/map.png" alt="地図画像" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+<!------------footer-------------------------------------------------->
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <img
+                    src="img/logomoji-footer.png"
+                    alt="わたし日和"
+                    class="footer-logo"
+                />
+                <p>営業時間　11:30〜16:00 / 定休日　土日祝日</p>
+                <small>&copy; KAORI ABE</small>
+            </div>
+        </footer>
+    </body>
+</html>
